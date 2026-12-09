@@ -31,10 +31,6 @@ http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/890
 https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1,24/7 MOVIE ACCION
 https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
-#EXTINF:-1, Andina RTV
-https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
-#EXTINF:-1,BITME
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/1049.ts
 #EXTINF:-1,PLANETA SALVAJE
 https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1,PLANETA HISTORIA
