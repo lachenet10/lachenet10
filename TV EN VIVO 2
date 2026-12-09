@@ -167,5 +167,3 @@ https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/chunks.m3u8?manifestfilter=v
 https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/conectado2/chunks.m3u8?maxrate=10000000&minrate=0&wmkid=0&uid=10015361&timestamp=1781556747&token=68f8a200b0dbb63870437b5cca1f5fe6
 #EXTINF:-1, Max channel
 https://live-evg5.tv360.bitel.com.pe/bitel/maxchannel/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
-#EXTINF:-1, LDM TV ARGENTINA
-https://live-evg10.tv360.bitel.com.pe/bitel/pampaargentina/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
