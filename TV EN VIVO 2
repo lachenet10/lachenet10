@@ -15,18 +15,18 @@ https://live-evg10.tv360.bitel.com.pe/bitel/cositeljuliaca/chunks.m3u8?manifestf
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/15
 #EXTINF:-1, RPP
 https://live-evg8.tv360.bitel.com.pe/bitel/rpp/chunks.m3u8?uid=12955367
-#EXTINF:-1,24/7 | LA FAMILIA PELUCHE
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/127678.ts
-#EXTINF:-1,MX | DISTRITO COMEDIA
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/40217.ts
-#EXTINF:-1,ENT | LAS ESTRELLAS
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/82347.ts
-#EXTINF:-1,FX HD
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/898.ts
-#EXTINF:-1,FX P
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/182868.ts
-#EXTINF:-1,HBO • OP01
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/905.ts
+#EXTINF:-1,24/7 JURASSIC PARK • LTV
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182502
+#EXTINF:-1,24/7 RoboCop • LTV
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182926
+#EXTINF:-1,24/7 Estrenos Cine 2023 HD CAM
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40219
+#EXTINF:-1,24/7 | Saga ( Harry Potter )
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/133643
+#EXTINF:-1,24/7 SAGA RAPIDOS Y FURIOSOS
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40220
+#EXTINF:-1,DHE HD
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/890
 #EXTINF:-1,HBO 2 • OP01 ☆
 http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/906.ts
 #EXTINF:-1,HBO FAMILY • OP01
@@ -39,12 +39,18 @@ http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/40218.ts
 http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/40219.ts
 #EXTINF:-1,24/7 LA PROFECÍA • LTV
 http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/182484.ts
+#EXTINF:-1,24/7 MOVIE TERROR
+https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+#EXTINF:-1,24/7 MOVIE ACCION
+https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Andina RTV
 https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1,BITME
 http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/1049.ts
-#EXTINF:-1,NICKELODEON
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/1070.ts
+#EXTINF:-1,PLANETA SALVAJE
+https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+#EXTINF:-1,PLANETA HISTORIA
+https://live-evg10.tv360.bitel.com.pe/bitel/planetahistoriaSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Nuestro Canal
 https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Zeleve Tv
@@ -114,11 +120,11 @@ https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/chunks.m3u8
 #EXTINF:-1,FUEGO TV
 http://lamtv.site:8080/Peru26/sEYvwgwr2j/168420.ts
 #EXTINF:-1, FMH movies
-http://lamtv.site:8080/Peru26/sEYvwgwr2j/167843.ts
+https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhmovies_abr/bitel/fmhmovies_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796855154&wmt=0&token=bdc75c90d746aed16bca543290938075
 #EXTINF:-1,FMH KIDS
 http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/167842.ts
 #EXTINF:-1, Creo Kids
-https://es2-p1-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreoKidsSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&wmkid=0&uid=10015361&timestamp=1785273363&token=9f9127deefec448a8d792be19117a3af
+https://es2-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreoKidsSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796855223&wmt=0&token=910cb569275ddea03e4c38a633348598
 #EXTINF:-1, Anima Kids
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/chunks.m3u8?uid=8343375
 #EXTINF:-1, Studio TV
