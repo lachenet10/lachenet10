@@ -19,8 +19,16 @@ https://live-evg8.tv360.bitel.com.pe/bitel/rpp/chunks.m3u8?uid=12955367
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182502
 #EXTINF:-1,24/7 RoboCop • LTV
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182926
+#EXTINF:-1,BITT TV
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/168056
+#EXTINF:-1,MX | DISTRITO COMEDIA
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40217
+#EXTINF:-1,FX P
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182868
 #EXTINF:-1,24/7 Estrenos Cine 2023 HD CAM
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40219
+#EXTINF:-1,24/7 Dinosaurios 1991
+http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/53170
 #EXTINF:-1,24/7 | Saga ( Harry Potter )
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/133643
 #EXTINF:-1,24/7 SAGA RAPIDOS Y FURIOSOS
@@ -43,6 +51,8 @@ https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/chunks.m3u8?uid=8343375
 https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Mega TV
 https://live-evg5.tv360.bitel.com.pe/bitel/megatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
+#EXTINF:-1, CARUSO TV
+https://live-evg13.tv360.bitel.com.pe/bitel/caruso/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Max TV
 https://live-evg11.tv360.bitel.com.pe/bitel/maxtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Wayra TV
