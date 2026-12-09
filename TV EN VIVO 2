@@ -37,8 +37,6 @@ https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/chunks.m3u8?ma
 https://live-evg10.tv360.bitel.com.pe/bitel/planetahistoriaSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Nuestro Canal
 https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
-#EXTINF:-1, Zeleve Tv
-https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Qosqo Times
 https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/chunks.m3u8?uid=8343375
 #EXTINF:-1, Urbana TV
@@ -50,9 +48,7 @@ https://live-evg11.tv360.bitel.com.pe/bitel/maxtv/chunks.m3u8?manifestfilter=vid
 #EXTINF:-1, Wayra TV
 https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/chunks.m3u8
 #EXTINF:-1, Alpha TV
-https://es1-p2-netcdn.bitel.com.pe/netcdn-live-7/bitel/bnbSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&wmkid=0&uid=10015361&timestamp=1786048530&token=38c8fcc3b2312b5be6f63969eb19830b
-#EXTINF:-1,PE | MOVISTAR PLUS SD
-http://lamtv.site:8080/Peru26/sEYvwgwr2j/127.ts
+https://es3-p2-netcdn.bitel.com.pe/netcdn-live-7/bitel/bnbSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796871699&wmt=0&token=1b07e546e443ad5f86c384191e869037
 #EXTINF:-1, GTv Pisco
 https://es1-p1-netcdn.bitel.com.pe/netcdn-live-4/bitel/gtvpiscoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&wmkid=0&uid=10015361&timestamp=1785361206&token=4f1aaffc67f5b032edfd15a2a35fe95d
 #EXTINF:-1, BH TV
