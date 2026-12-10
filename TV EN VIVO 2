@@ -33,6 +33,8 @@ http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/53170
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/133643
 #EXTINF:-1,24/7 SAGA RAPIDOS Y FURIOSOS
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40220
+#EXTINF:-1, BH TV
+https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1,DHE HD
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/890
 #EXTINF:-1,24/7 MOVIE TERROR
@@ -61,8 +63,6 @@ https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/chunks.m3u8
 https://es3-p2-netcdn.bitel.com.pe/netcdn-live-7/bitel/bnbSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796871699&wmt=0&token=1b07e546e443ad5f86c384191e869037
 #EXTINF:-1, GTv Pisco
 https://es1-p1-netcdn.bitel.com.pe/netcdn-live-4/bitel/gtvpiscoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&wmkid=0&uid=10015361&timestamp=1785361206&token=4f1aaffc67f5b032edfd15a2a35fe95d
-#EXTINF:-1, BH TV
-https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Tiempo Real TV
 https://live-evg11.tv360.bitel.com.pe/bitel/tiemporealtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Onda TV
