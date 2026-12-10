@@ -33,14 +33,16 @@ http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/53170
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/133643
 #EXTINF:-1,24/7 SAGA RAPIDOS Y FURIOSOS
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40220
-#EXTINF:-1, BH TV
-https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1,DHE HD
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/890
 #EXTINF:-1,24/7 MOVIE TERROR
 https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1,24/7 MOVIE ACCION
 https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+#EXTINF:-1, Mega TV
+https://live-evg5.tv360.bitel.com.pe/bitel/megatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
+#EXTINF:-1, BH TV
+https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1,PLANETA SALVAJE
 https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1,PLANETA HISTORIA
@@ -51,8 +53,6 @@ https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/chunks.m3u8?manifestfilter=
 https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/chunks.m3u8?uid=8343375
 #EXTINF:-1, Urbana TV
 https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
-#EXTINF:-1, Mega TV
-https://live-evg5.tv360.bitel.com.pe/bitel/megatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, CARUSO TV
 https://live-evg13.tv360.bitel.com.pe/bitel/caruso/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Max TV
