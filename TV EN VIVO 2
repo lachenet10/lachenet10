@@ -31,6 +31,10 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=vide
 https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/chunks.m3u8?uid=8343375
 #EXTINF:-1,BITT TV
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/168056
+#EXTINF:-1, FMH movies
+https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhmovies_abr/bitel/fmhmovies_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796962983&wmt=0&token=4819be678f16dc4c946f658360ff31c6
+#EXTINF:-1,FMH KIDS
+https://es3-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhkids_abr/bitel/fmhkids_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963073&wmt=0&token=b1e0917296a5d4b6cc68c884f1683d65
 #EXTINF:-1,MX | DISTRITO COMEDIA
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40217
 #EXTINF:-1,24/7 Estrenos Cine 2023 HD CAM
@@ -107,12 +111,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/chunks.m3u8?manifestfi
 https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/chunks.m3u8
 #EXTINF:-1,FUEGO TV
 http://lamtv.site:8080/Peru26/sEYvwgwr2j/168420.ts
-#EXTINF:-1, FMH movies
-https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhmovies_abr/bitel/fmhmovies_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796855154&wmt=0&token=bdc75c90d746aed16bca543290938075
-#EXTINF:-1,FMH KIDS
-http://ltv.ddns.net:8080/Peru10/6K2PFnprpn/167842.ts
 #EXTINF:-1, Creo Kids
-https://es2-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreoKidsSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796855223&wmt=0&token=910cb569275ddea03e4c38a633348598
+https://es3-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreoKidsSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963208&wmt=0&token=9f48955f3bc40427eaafa967ca3bdde0
 #EXTINF:-1, Anima Kids
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/chunks.m3u8?uid=8343375
 #EXTINF:-1, Studio TV
@@ -156,7 +156,7 @@ https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
 #EXTINF:-1, TV LIBERTAD
 https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, CREO TV+
-https://es2-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreomasSRT/chunks.m3u8?maxrate=10000000&minrate=0&wmkid=0&uid=10015361&timestamp=1781555814&token=11d8ce263f35810224ec67b697ad8e30
+https://es5-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreomasSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963292&wmt=0&token=6ce7ae658adc51c5a0d9899ea7bbc57d
 #EXTINF:-1, Yoli TV
 https://live-evg5.tv360.bitel.com.pe/bitel/yolitvSRT/chunks.m3u8?uid=8343375
 #EXTINF:-1, RTV INFANTIL
