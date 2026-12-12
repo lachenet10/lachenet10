@@ -29,6 +29,8 @@ https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/chunks.m3u8?manifestfil
 https://live-evg5.tv360.bitel.com.pe/bitel/megatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, BH TV
 https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
+#EXTINF:-1, Tarapoto TV
+https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/chunks.m3u8
 #EXTINF:-1, Solar TV
 https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Imperial TV
@@ -39,8 +41,6 @@ http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/168056
 https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhmovies_abr/bitel/fmhmovies_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796962983&wmt=0&token=4819be678f16dc4c946f658360ff31c6
 #EXTINF:-1,FMH KIDS
 https://es3-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhkids_abr/bitel/fmhkids_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963073&wmt=0&token=b1e0917296a5d4b6cc68c884f1683d65
-#EXTINF:-1,MX | DISTRITO COMEDIA
-http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40217
 #EXTINF:-1,24/7 Estrenos Cine 2023 HD CAM
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40219
 #EXTINF:-1,24/7 SAGA RAPIDOS Y FURIOSOS
@@ -59,8 +59,6 @@ http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/890
 https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Qosqo Times
 https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/chunks.m3u8?uid=8343375
-#EXTINF:-1, Urbana TV
-https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, CARUSO TV
 https://live-evg13.tv360.bitel.com.pe/bitel/caruso/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Max TV
@@ -68,11 +66,9 @@ https://live-evg11.tv360.bitel.com.pe/bitel/maxtv/chunks.m3u8?manifestfilter=vid
 #EXTINF:-1, Wayra TV
 https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/chunks.m3u8
 #EXTINF:-1, Alpha TV
-https://es3-p2-netcdn.bitel.com.pe/netcdn-live-7/bitel/bnbSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796871699&wmt=0&token=1b07e546e443ad5f86c384191e869037
+https://es2-p2-netcdn.bitel.com.pe/netcdn-live-7/bitel/bnbSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797108144&wmt=0&token=16175010a31f5b4da6bb201fd13edd96
 #EXTINF:-1, GTv Pisco
-https://es1-p1-netcdn.bitel.com.pe/netcdn-live-4/bitel/gtvpiscoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&wmkid=0&uid=10015361&timestamp=1785361206&token=4f1aaffc67f5b032edfd15a2a35fe95d
-#EXTINF:-1, Tiempo Real TV
-https://live-evg11.tv360.bitel.com.pe/bitel/tiemporealtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+https://es4-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/gtvpiscoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797108231&wmt=0&token=962e95ab3c8077bcc97d768c24ff5b2b
 #EXTINF:-1, Onda TV
 https://live-evg5.tv360.bitel.com.pe/bitel/onda/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, DAC TV
@@ -81,8 +77,6 @@ https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/chunks.m3u8?manifestfilter=v
 https://live-evg11.tv360.bitel.com.pe/bitel/uniteltvSRT/chunks.m3u8
 #EXTINF:-1, Bonita TV
 https://live-evg8.tv360.bitel.com.pe/bitel/bonitatv/chunks.m3u8?uid=8343375
-#EXTINF:-1, Fillka TV
-https://live-evg5.tv360.bitel.com.pe/bitel/fillka/chunks.m3u8?uid=8343375
 #EXTINF:-1, Creo Latino
 https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Andes TV
@@ -93,85 +87,53 @@ https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/chunks.m3u8?manifestfilt
 https://live-evg7.tv360.bitel.com.pe/bitel/rumba/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Teleselva
 https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/chunks.m3u8
-#EXTINF:-1, TVO+
-https://live-evg11.tv360.bitel.com.pe/bitel/tvo/chunks.m3u8
 #EXTINF:-1, Mac TV
 https://live-evg8.tv360.bitel.com.pe/bitel/mactv/chunks.m3u8?uid=8343375
 #EXTINF:-1, Master TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/chunks.m3u8?uid=8343375
-#EXTINF:-1, Tarapoto TV
-https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/chunks.m3u8
-#EXTINF:-1, Tarapoto Television
-https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, TV Mar
 https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/chunks.m3u8
 #EXTINF:-1, Nativa
 https://live-evg5.tv360.bitel.com.pe/bitel/nativa/chunks.m3u8?uid=8343375
 #EXTINF:-1, Casma Tv
 https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/chunks.m3u8
-#EXTINF:-1, Cajamarca TV
-https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, TV+ Chincha
 https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/chunks.m3u8
 #EXTINF:-1,FUEGO TV
-http://lamtv.site:8080/Peru26/sEYvwgwr2j/168420.ts
+https://live-evg5.tv360.bitel.com.pe/bitel/fuegotv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Creo Kids
-https://es3-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreoKidsSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963208&wmt=0&token=9f48955f3bc40427eaafa967ca3bdde0
+https://es4-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreoKidsSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797108783&wmt=0&token=ce90d5f3867645566678851ce5145dc3
 #EXTINF:-1, Anima Kids
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/chunks.m3u8?uid=8343375
-#EXTINF:-1, Studio TV
-https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/chunks.m3u8?manifestfilter=video_bitrate:1-4400000&uid=11078460
 #EXTINF:-1, Cadena TV
 https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Nativa TV Chanchamayo
 https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
-#EXTINF:-1, FILLKA TV
-https://live-evg5.tv360.bitel.com.pe/bitel/fillka/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
-#EXTINF:-1, ONCE TV
-https://live-evg10.tv360.bitel.com.pe/bitel/canal11/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Huaral en Linea
 https://live-evg8.tv360.bitel.com.pe/bitel/huaralenlineaSRT-TRA/chunks.m3u8?uid=8343375
 #EXTINF:-1, Aldia TV
 https://live-evg11.tv360.bitel.com.pe/bitel/aldiatvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Doble C
-https://live-evg18.tv360.bitel.com.pe/bitel/doblecSRT/chunks.m3u8
-#EXTINF:-1, Riku TV
-https://live-evg7.tv360.bitel.com.pe/bitel/riku/chunks.m3u8
+https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/doblecSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797109056&wmt=0&token=a0b75ac5a06c941904a6aa5443b20320
 #EXTINF:-1, Atlantis Tv Ayacucho
 https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/chunks.m3u8?uid=5272811
-#EXTINF:-1, Aura TV
-https://live-evg8.tv360.bitel.com.pe/bitel/auratvSRT/chunks.m3u8?uid=8343375
 #EXTINF:-1, Sabor Mix
 https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Vision Sur
-https://live-evg8.tv360.bitel.com.pe/bitel/visionsur-UDP_abr/bitel/visionsur-UDP_480p/chunks.m3u8?uid=13457839
-#EXTINF:-1, Unicentro Tv
-https://live-evg11.tv360.bitel.com.pe/bitel/unicentro/chunks.m3u8
-#EXTINF:-1, Huanta TV
-https://es3-p1-netcdn.bitel.com.pe/netcdn-live-4/bitel/huantatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&wmkid=0&uid=10015361&timestamp=1785274077&token=54afbced68edf68f3cc2d3cd757c58be
+https://es4-p2-netcdn.bitel.com.pe/netcdn-live-7/bitel/visionsur/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797109212&wmt=0&token=74362cdc7b11bcc67c66d49296552938
 #EXTINF:-1, NZK TV
 https://live-evg10.tv360.bitel.com.pe/bitel/nasca/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
-#EXTINF:-1, NKZ TV
-https://live-evg10.tv360.bitel.com.pe/bitel/nasca/chunks.m3u8?uid=8343375
-#EXTINF:-1, Canal 34
-https://live-evg10.tv360.bitel.com.pe/bitel/canal34SRT/chunks.m3u8?uid=8343375
-#EXTINF:-1 tvg-id="EliasPinaTV.do@SD" tvg-logo="https://i.imgur.com/VqxSsZD.png" group-title="General",Elias Pina TV (720p) [Not 24/7]
-https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
 #EXTINF:-1, TV LIBERTAD
 https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, CREO TV+
-https://es5-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreomasSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963292&wmt=0&token=6ce7ae658adc51c5a0d9899ea7bbc57d
-#EXTINF:-1, Yoli TV
-https://live-evg5.tv360.bitel.com.pe/bitel/yolitvSRT/chunks.m3u8?uid=8343375
+https://es5-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/CreomasSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797109488&wmt=0&token=b02a6556cb404e54cc834fe3baf6638a
 #EXTINF:-1, RTV INFANTIL
 https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, DUNAS TV
-https://es4-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/dunastv/chunks.m3u8?maxrate=10000000&minrate=0&wmkid=0&uid=10015361&timestamp=1781558361&token=cd41591595b775016481447576ba27b4
-#EXTINF:-1, Folklore TV
-https://live-evg18.tv360.bitel.com.pe/bitel/folkloretvSRT/chunks.m3u8
+https://es2-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/dunastv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797109581&wmt=0&token=27797f5db444c13c1724b93311f948b8
 #EXTINF:-1, 36TV HUACHO
 https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, Conecta2 TV
-https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/conectado2/chunks.m3u8?maxrate=10000000&minrate=0&wmkid=0&uid=10015361&timestamp=1781556747&token=68f8a200b0dbb63870437b5cca1f5fe6
+https://es4-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/conectado2/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797109689&wmt=0&token=2befed89673a1c62c70b24c4b6be995c
 #EXTINF:-1, Max channel
 https://live-evg5.tv360.bitel.com.pe/bitel/maxchannel/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
