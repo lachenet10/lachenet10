@@ -43,20 +43,12 @@ http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/168056
 https://es1-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhmovies_abr/bitel/fmhmovies_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796962983&wmt=0&token=4819be678f16dc4c946f658360ff31c6
 #EXTINF:-1,FMH KIDS
 https://es3-p2-netcdn.bitel.com.pe/netcdn-live-4/bitel/fmhkids_abr/bitel/fmhkids_480p/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1796963073&wmt=0&token=b1e0917296a5d4b6cc68c884f1683d65
-#EXTINF:-1,24/7 Estrenos Cine 2023 HD CAM
-http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40219
-#EXTINF:-1,24/7 SAGA RAPIDOS Y FURIOSOS
-http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/40220
 #EXTINF:-1,24/7 Jurassic Park • LTV
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182502
 #EXTINF:-1,24/7 | Saga ( Harry Potter )
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/133643
 #EXTINF:-1,24/7 Dinosaurios 1991
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/53170
-#EXTINF:-1,FX P
-http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/182868
-#EXTINF:-1,DHE HD
-http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/890
 #EXTINF:-1, Nuestro Canal
 https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Canal 25
