@@ -15,6 +15,8 @@ https://live-evg10.tv360.bitel.com.pe/bitel/cositeljuliaca/chunks.m3u8?manifestf
 http://ltv.ddns.net:8080/Peru20/YymrZvKgnR/15
 #EXTINF:-1, RPP
 https://live-evg8.tv360.bitel.com.pe/bitel/rpp/chunks.m3u8?uid=12955367
+#EXTINF:-1,Piura TV
+https://es2-p2-netcdn.bitel.com.pe/netcdn-live-5/bitel/piuratvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361&timestamp=1797107151&wmt=0&token=b5ae303324bdd0127d7d45393d710932
 #EXTINF:-1,PLANETA SALVAJE
 https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1,PLANETA HISTORIA
@@ -27,6 +29,8 @@ https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/chunks.m3u8?manifestfil
 https://live-evg5.tv360.bitel.com.pe/bitel/megatv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
 #EXTINF:-1, BH TV
 https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000&uid=10015361
+#EXTINF:-1, Solar TV
+https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 #EXTINF:-1, Imperial TV
 https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/chunks.m3u8?uid=8343375
 #EXTINF:-1,BITT TV
